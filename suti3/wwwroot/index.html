@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Süti-receptkönyv</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🍪 Süti-receptkönyv</h1>
+        <nav>
+            <a href="#sajat">Saját receptek</a>
+            <a href="#nagyvilag">Sütik a nagyvilágból</a>
+            <a href="#arfolyam">Hozzávalók ára</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Saját adatbázis (hozott.js tölti fel) -->
+        <section id="sajat">
+            <h2>Saját receptek</h2>
+            <input id="kereso" type="text" placeholder="Keresés név szerint..." />
+            <p id="darab"></p>
+            <table>
+                <thead>
+                    <tr><th>ID</th><th>Név</th><th>Leírás</th></tr>
+                </thead>
+                <tbody id="tb_fogasok"></tbody>
+            </table>
+        </section>
+
+        <!-- Külső API: TheMealDB (vizsga.js tölti fel) -->
+        <section id="nagyvilag">
+            <h2>Sütik a nagyvilágból</h2>
+            <p>Kattints egy sütire a receptjéért!</p>
+            <div id="kartyak" class="kartyak"></div>
+            <div id="reszletek" class="reszletek"></div>
+        </section>
+
+        <!-- Saját API (nyersanyagok) + külső API: Frankfurter árfolyam (vizsga.js) -->
+        <section id="arfolyam">
+            <h2>Mennyibe kerül egy hozzávaló?</h2>
+            <p>Add meg a hozzávaló azonosítóját, és megmutatjuk az egységárát forintban és euróban.</p>
+            <input id="nyersanyagId" type="number" placeholder="Hozzávaló azonosítója (pl. 38)" />
+            <button id="arKereses">Ár lekérdezése</button>
+            <p id="arEredmeny"></p>
+        </section>
+
+    </main>
+
+    <footer>Süti-receptkönyv · Software Engineering 3. ZH</footer>
+
+    <script src="hozott.js"></script>
+    <script src="vizsga.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+@suti3_HostAddress = http://localhost:5133
+
+GET {{suti3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

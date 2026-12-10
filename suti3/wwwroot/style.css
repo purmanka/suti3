@@ -1,0 +1,121 @@
+/* Süti-receptkönyv stíluslap */
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fdf6ec;
+    color: #4a3428;
+}
+
+header {
+    background-color: #8b5a3c;
+    color: white;
+    padding: 20px 40px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: #ffe8cc;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #8b5a3c;
+    border-bottom: 2px solid #f0d9c0;
+    padding-bottom: 8px;
+}
+
+input, button {
+    padding: 8px 12px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #c9a98a;
+}
+
+button {
+    background-color: #d98c5f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b8703f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #e8d5c0;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f7e6d3;
+}
+
+tr:nth-child(even) {
+    background-color: #fffaf4;
+}
+
+.kartyak {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.kartya {
+    background-color: #fffaf4;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.kartya:hover {
+    transform: scale(1.04);
+}
+
+.kartya img {
+    width: 100%;
+}
+
+.reszletek img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #8b5a3c;
+}
